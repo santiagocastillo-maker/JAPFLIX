@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAPFLIX 🎬</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark">
+
+  <!-- Navbar -->
+  <header class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand text-danger fw-bold fs-4" href="#">JAPFLIX</a>
+      <form class="d-flex ms-auto" onsubmit="return false;">
+        <input class="form-control me-2" type="search" id="searchInput" placeholder="Buscar película..." />
+        <button class="btn btn-danger" id="searchBtn" type="button">Buscar</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-end">
+    <div class="container text-white mb-5">
+      <h1 class="display-4 fw-bold">🎄 ¡¡Próximamente la quinta temporada de Stranger Things!! 🎅</h1>
+      <p class="lead">Proyecto JAPFLIX - Santi ❤️</p>
+    </div>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="container mt-5 pt-5">
+    <h3 class="text-light mb-3">Resultados</h3>
+    <ul class="list-group" id="lista"></ul>
+  </main>
+
+  <!-- Offcanvas detalle -->
+  <div class="offcanvas offcanvas-top text-bg-dark h-auto" tabindex="-1" id="detailOffcanvas">
+    <div class="offcanvas-header">
+      <h5 id="detailTitle"></h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p id="detailOverview" class="mb-2"></p>
+      <p><strong>Géneros:</strong> <span id="detailGenres"></span></p>
+
+      <!-- Dropdown con info extra -->
+      <div class="dropdown mt-3">
+        <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+          Más información
+        </button>
+        <ul class="dropdown-menu dropdown-menu-dark">
+          <li><span class="dropdown-item-text">Año: <span id="detailYear"></span></span></li>
+          <li><span class="dropdown-item-text">Duración: <span id="detailRuntime"></span> min</span></li>
+          <li><span class="dropdown-item-text">Presupuesto: <span id="detailBudget"></span></span></li>
+          <li><span class="dropdown-item-text">Ganancias: <span id="detailRevenue"></span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center text-muted py-4">
+    <p>© 2025 JAPFLIX | Proyecto educativo - Jóvenes a Programar</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/JS.js"></script>
+</body>
+</html>
